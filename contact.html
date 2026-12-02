@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact SAM-KEM for orders, product questions and customer support.">
+  <title>Contact Us | SAM-KEM</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+  <style>
+    .contact-hero{margin-top:76px;padding:clamp(65px,9vw,110px) 0 55px;background:#171717;color:#fff}
+    .contact-hero .eyebrow{color:#aebeff;font-size:.75rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase}
+    .contact-hero h1{font-size:clamp(2.7rem,6vw,5rem);font-weight:700;letter-spacing:-2.5px;line-height:1.05;margin:16px 0}
+    .contact-hero p{max-width:600px;color:#c5c5c5;line-height:1.85;margin:0}
+    .contact-area{padding:70px 0 100px}
+    .contact-card{height:100%;padding:clamp(25px,4vw,40px);background:#fff;border:1px solid rgba(21,21,21,.09);border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.045)}
+    .contact-card h2{font-size:1.55rem;font-weight:700;letter-spacing:-.7px;margin-bottom:12px}
+    .contact-card>p{color:#77736d;line-height:1.8;font-size:.9rem}
+    .contact-method{display:flex;align-items:center;gap:15px;padding:18px 0;border-bottom:1px solid rgba(21,21,21,.1)}
+    .contact-method:last-child{border:0}
+    .contact-method i{width:45px;height:45px;display:grid;place-items:center;flex:0 0 45px;border-radius:12px;background:#e9edff;color:#3157e8;font-size:19px}
+    .contact-method small{display:block;color:#77736d;margin-bottom:4px}
+    .contact-method a,.contact-method strong{color:#151515;font-weight:600}
+    .contact-form label{display:block;font-size:.82rem;font-weight:600;margin:18px 0 8px}
+    .contact-form input,.contact-form textarea{width:100%;padding:13px 14px;border:1px solid rgba(21,21,21,.16);border-radius:7px;background:#fbfaf7;outline:none;font-size:.9rem}
+    .contact-form input:focus,.contact-form textarea:focus{border-color:#3157e8;box-shadow:0 0 0 3px rgba(49,87,232,.1)}
+    .contact-form textarea{min-height:145px;resize:vertical}
+    .contact-form button{margin-top:22px;width:100%;border:0}
+    .contact-note{font-size:.78rem;color:#77736d;margin-top:13px}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">SAM<span>-KEM</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      <div class="collapse navbar-collapse" id="navbar">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons"><a href="https://wa.me/2349063320838" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="contact-hero">
+    <div class="container">
+      <div class="eyebrow">WE'RE HERE TO HELP</div>
+      <h1>Let's talk<br><span style="color:#aebeff">style.</span></h1>
+      <p>Questions about an item, an order, or a collection? Send us a message and the SAM-KEM team will be happy to help.</p>
+    </div>
+  </header>
+
+  <main class="contact-area">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <section class="contact-card">
+            <h2>Get in touch</h2>
+            <p>Reach out through any of the channels below. For the quickest response, message us on WhatsApp.</p>
+            <div class="contact-method">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div><small>WhatsApp / Phone</small><a href="https://wa.me/2349063320838">0906 332 0838</a></div>
+            </div>
+            <div class="contact-method">
+              <i class="fa-regular fa-clock"></i>
+              <div><small>Business hours</small><strong>Monday – Saturday</strong></div>
+            </div>
+            <div class="contact-method">
+              <i class="fa-solid fa-shirt"></i>
+              <div><small>What we can help with</small><strong>Products, orders &amp; support</strong></div>
+            </div>
+          </section>
+        </div>
+        <div class="col-lg-7">
+          <section class="contact-card">
+            <h2>Send us a message</h2>
+            <p>Complete the form and we'll open WhatsApp with your message ready to send.</p>
+            <form class="contact-form" id="contactForm">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" placeholder="Enter your name" required>
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" placeholder="Enter your phone number">
+              <label for="subject">What is this about?</label>
+              <input id="subject" name="subject" type="text" placeholder="e.g. Product inquiry or order">
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" placeholder="How can we help you?" required></textarea>
+              <button class="btn-gold" type="submit">Continue on WhatsApp <i class="fa-brands fa-whatsapp ms-2"></i></button>
+              <div class="contact-note">Your message will not be sent until you press Send in WhatsApp.</div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <h2>SAM<span>-KEM</span></h2>
+          <p>Quality Wear at Affordable Prices.<br>Discover stylish outfits for every occasion.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/2349063320838" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h4>Contact</h4>
+          <p>Phone / WhatsApp<br><a href="https://wa.me/2349063320838" style="color:#fff">0906 332 0838</a></p>
+          <p>Monday – Saturday</p>
+        </div>
+      </div>
+      <hr>
+      <div class="copyright">© 2026 SAM-KEM. All rights reserved.</div>
+    </div>
+  </footer>
+  <a class="whatsapp" href="https://wa.me/2349063320838" aria-label="Chat with SAM-KEM on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="JS/script.js"></script>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const form = new FormData(this);
+      const message = [
+        'Hello SAM-KEM,',
+        'My name is ' + form.get('name'),
+        'Phone: ' + (form.get('phone') || 'Not provided'),
+        'Subject: ' + (form.get('subject') || 'General inquiry'),
+        'Message: ' + form.get('message')
+      ].join('\\n');
+      window.open('https://wa.me/2349063320838?text=' + encodeURIComponent(message), '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
